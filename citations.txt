@@ -65,7 +65,7 @@ MEDIA SOURCES
 - `images/web-links.png` — Screenshot of my Web Links class exercise.
 - `images/first-website.png` — Screenshot of my first HTML website.
 - `images/typography-poster.png` and `media/typography-poster.pdf` — Preview and PDF of my Typography Poster assignment.
-- `media/audio-voiceover.mp4` — My Audio Voiceover assignment, played inside Card 6.
+- `media/Zulu_Capstone.mp4` — ITE 170 portfolio video. Intro and outro generated with Google Flow. Soundtrack generated with Suno AI.
 
 FONT  
 DM Sans, Google Fonts, SIL Open Font License 1.1.  
