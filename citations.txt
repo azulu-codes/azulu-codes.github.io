@@ -1,0 +1,121 @@
+=== CITATIONS FOR INDEX.HTML ===
+
+STARTER TEMPLATE  
+Source: ITE 170 capstone portfolio template provided through Canvas.  
+Used in: Home page structure, navigation, feature sections, and project card layout.
+
+AI ASSISTANCE  
+Tool: ChatGPT, OpenAI, December 2026.  
+Used in: `index.html` and `css/index.css` for guidance and snippets for hero and card images, image sizing, font and palette changes, and project descriptions. I applied the changes and supplied the images and screenshots.  
+Example prompt: “what next (also mention the lines where I should make changes)”
+
+MEDIA SOURCES  
+`images/hero-lake.JPEG` — Lake photograph from my Still Manzi Photo Studio project. Original photograph by Alex Zulu.  
+`images/still-manzi-gallery.png` — Screenshot of my Still Manzi Photo Studio gallery.  
+`images/design-lab.png` — Screenshot of my Design Lab homepage.  
+`images/web-links.png` — Screenshot of my Alex’s Web Links assignment.
+
+FONT  
+DM Sans — Google Fonts, SIL Open Font License 1.1.  
+https://github.com/google/fonts/blob/main/ofl/dmsans/OFL.txt
+
+=== CITATIONS FOR ABOUT.HTML ===
+
+STARTER TEMPLATE  
+Source: ITE 170 capstone portfolio template provided through Canvas.  
+Used in: About page layout, Skills grid, Education timeline, and approach cards.
+
+AI ASSISTANCE  
+Tool: ChatGPT, OpenAI, December 2026.  
+Prompt: The About Page assignment brief pasted into ChatGPT, followed by requests to check my saved edits and guide me through the next section.  
+Used in: about.html and css/about.css.  
+Changes: Helped draft and revise my bio, skills descriptions, timeline, and approach cards. Provided HTML and CSS guidance for the profile image and for matching the colors and font to Home. I added my personal details and applied the edits.
+
+PROFILE PHOTO  
+File: images/profile.JPG  
+Source: Taken by Alex Zulu.  
+Permission: Original photo taken by me
+
+ICONS  
+Source: Phosphor Icons, loaded through the template’s @phosphor-icons/web CDN.  
+URL: https://phosphoricons.com/  
+License: MIT.
+
+FONT  
+Name: DM Sans.  
+Source: Google Fonts.  
+License: SIL Open Font License 1.1.  
+https://github.com/google/fonts/blob/main/ofl/dmsans/OFL.txt
+
+=== CITATIONS FOR PROJECTS.HTML ===
+
+STARTER TEMPLATE  
+Source: ITE 170 capstone portfolio template provided through Canvas.  
+Used for the Projects page layout, filtering, project cards, featured section, and CTA.
+
+AI ASSISTANCE  
+Tool: ChatGPT, OpenAI, December 2026.  
+Example prompt: “I need the audio to play in card then”  
+Used in: `projects.html` and `css/projects.css`.  
+Changes: ChatGPT suggested card markup and descriptions, helped outline the Design Lab case study, provided guidance for matching the Home palette and font, and showed me how to put a playable MP4 inside Card 6. I applied the edits, supplied the project work, and added the published site links.
+
+MEDIA SOURCES  
+- `images/still-manzi-gallery.png` — Screenshot of my Still Manzi Photo Studio website.
+- `images/design-lab.png` — Screenshot of my Design Lab midterm website. Used in the card and the featured section.
+- `images/web-links.png` — Screenshot of my Web Links class exercise.
+- `images/first-website.png` — Screenshot of my first HTML website.
+- `images/typography-poster.png` and `media/typography-poster.pdf` — Preview and PDF of my Typography Poster assignment.
+- `media/audio-voiceover.mp4` — My Audio Voiceover assignment, played inside Card 6.
+
+FONT  
+DM Sans, Google Fonts, SIL Open Font License 1.1.  
+https://github.com/google/fonts/blob/main/ofl/dmsans/OFL.txt
+
+=== CITATIONS FOR CONTACT.HTML ===
+
+STARTER TEMPLATE  
+Source: ITE 170 capstone portfolio template provided through Canvas. Used for the Contact layout, form fields, and submission script.
+
+AI ASSISTANCE  
+Tool: ChatGPT, OpenAI, December 2026.  
+Prompt context: I shared the Contact Page assignment brief and asked to work through it step by step. I clarified which social platforms I use.  
+Used in: contact.html and css/contact.css.  
+Changes: ChatGPT suggested contact and hero copy, showed me where to add my social links and Formspree endpoint, and helped match the colors and font to Home. I applied the edits and supplied my own account details.
+
+ICONS  
+Phosphor Icons, loaded through the template’s @phosphor-icons/web CDN. MIT license.  
+https://phosphoricons.com/
+
+FONT  
+DM Sans, Google Fonts. SIL Open Font License 1.1.  
+https://github.com/google/fonts/blob/main/ofl/dmsans/OFL.txt
+
+=== CITATIONS FOR MULTIMEDIA.HTML ===
+
+STARTER TEMPLATE  
+Source: ITE 170 capstone portfolio template provided through Canvas.  
+Used for the tabs, gallery layout, lightbox, and animation card layout.
+
+AI ASSISTANCE  
+Tool: ChatGPT, OpenAI, December 2026.  
+Prompt: I shared the Multimedia assignment brief and asked to work through the template step by step.  
+Used in: multimedia.html and css/multimedia.css.  
+Changes: ChatGPT suggested the video and audio player markup, helped connect the photo captions to the lightbox, and provided the Lake Ripple CSS animation. I applied the edits and selected the media.
+
+VIDEO AND POSTER  
+media/Zulu_Capstone.mp4 — My ITE 170 multimedia showcase, edited in DaVinci Resolve.  
+images/capstone-poster.png — Still frame from my showcase.  
+Generated intro and outro, if used — Google Veo
+
+PHOTOGRAPHY  
+Original photos by Alex Zulu: images/hero-lake.JPEG, images/IMG_0502.JPEG, images/IMG_1297.JPEG, images/IMG_1598.JPEG, images/img1232.jpg, and images/img2321.jpg.
+
+SOUNDTRACK  
+File: media/capstone-song.mp3  
+Track title and creator: MAP-log-roll-drop Suno AI  
+Source and license: Suno.com, prompt: A 60–90 second instrumental amapiano cut at a brisk 116 BPM, with clipped log-drum rolls and a deep, bouncing sub-bass driving a tight four-on-the-floor pulse, Layer syncopated shaker, crisp rim clicks, and bright piano chords with short, rapid-fire synth stabs, Keep the groove densely layered and nimble, using quick fills, filter cuts, and a compact breakdown before a punchy final drop 
+
+
+ICONS AND FONT  
+Phosphor Icons, MIT license. https://phosphoricons.com/  
+DM Sans, Google Fonts, SIL Open Font License 1.1. https://github.com/google/fonts/blob/main/ofl/dmsans/OFL.txt
